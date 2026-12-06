@@ -39,11 +39,12 @@ type myFunctionType func(int) int
 func main() {
 	numbers := []int{1, 2, 3, 4}
 
-	doubled := transformNumbers(&numbers, double)
+	doubled := transformNumbers(&numbers, double) // adding double (a function) as a parameter
 
 	fmt.Println(doubled)
 }
 
+// We have to specify the function type => myFunctionType
 func transformNumbers(numbers *[]int, transform myFunctionType) []int {
 	dNumbers := []int{}
 
