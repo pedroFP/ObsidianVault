@@ -29,6 +29,7 @@ func calculateFutureValue() (foo float64, flag float64) {
 ```
 # Functions as Values
 Functions are **first class values**. This means that functions can be treated like any other value, such as an `int`, `string` or a `bool`.
+> Functions can return functions as values
 ```go
 package main
 
