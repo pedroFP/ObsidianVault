@@ -13,15 +13,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Go Make.md",
+                "file": "Go Generics.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Go Make"
+              "title": "Go Generics"
+            }
+          },
+          {
+            "id": "55e2cfe5d39bfa23",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Go Functions.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Go Functions"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -197,11 +212,16 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "f24c44c61372c831",
+  "active": "55e2cfe5d39bfa23",
   "lastOpenFiles": [
+    "Go Methods.md",
+    "Go Generics.md",
+    "Go Functions.md",
+    "Go Types.md",
+    "Go Context.md",
+    "Pointers/Pointers.md",
     "Go Make.md",
     "Go Maps.md",
-    "Pointers/Pointers.md",
     "Pointers/sketch.md",
     "Go Arrays & Slices.md",
     "Go Structs.md",
@@ -211,13 +231,9 @@
     "Go Variable Declaration.md",
     "Handling Long User Input.md",
     "Go Error Handling.md",
-    "Go Generics.md",
     "attachments/Pasted image 20261014212227.png",
     "README.md",
     "index.base",
-    "Go Methods.md",
-    "Go Types.md",
-    "Go Functions.md",
     "Packages & Modules/Go Packages.md",
     "Packages & Modules/Go Modules.md",
     "attachments",
@@ -238,7 +254,6 @@
     "README.base",
     "Untitled.canvas",
     "Go Course/Untitled.canvas",
-    "WiFi.md",
-    "2026-07-22.md"
+    "WiFi.md"
   ]
 }

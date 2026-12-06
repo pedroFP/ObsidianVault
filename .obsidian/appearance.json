@@ -1,6 +1,7 @@
 {
   "baseFontSizeAction": false,
   "textFontFamily": "JetBrains Mono",
-  "theme": "obsidian",
-  "cssTheme": "Primary"
+  "theme": "moonstone",
+  "cssTheme": "Primary",
+  "showRibbon": true
 }
